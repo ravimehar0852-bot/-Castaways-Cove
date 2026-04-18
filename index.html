@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Castaways Cove | Breckenridge, CO</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600;700;900&family=Playfair+Display:ital,wght@1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav-logo">🌺 Castaways Cove</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link active">Home</a></li>
+      <li><a href="#menu" class="nav-link">Menu</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HOME -->
+  <section id="home" class="page active">
+    <div class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <p class="hero-tagline">✦ Highest Tiki Bar on Earth ✦</p>
+        <h1 class="hero-title">Castaways<br/><span>Cove</span></h1>
+        <p class="hero-sub">Poke bowls · Island eats · Tropical cocktails<br/>Breckenridge, CO · 9,600 ft elevation</p>
+        <div class="hero-ctas">
+          <a href="#menu" class="btn btn-primary nav-link">View Menu</a>
+          <a href="#contact" class="btn btn-outline nav-link">Find Us</a>
+        </div>
+        <div class="hero-badges">
+          <div class="badge">⭐ 4.7 Rating</div>
+          <div class="badge">473 Reviews</div>
+          <div class="badge">🌈 LGBTQ+ Friendly</div>
+        </div>
+      </div>
+      <div class="hero-palms">
+        <div class="palm palm-left">🌴</div>
+        <div class="palm palm-right">🌴</div>
+      </div>
+    </div>
+
+    <div class="highlights section-pad">
+      <div class="container">
+        <h2 class="section-title">Why Locals Love Us</h2>
+        <div class="cards-grid">
+          <div class="card reveal"><div class="card-icon">🍣</div><h3>Fresh Poke Bowls</h3><p>Pristine tuna & salmon bowls crafted with care — vibrant, well-balanced, and unforgettable at altitude.</p></div>
+          <div class="card reveal"><div class="card-icon">🍹</div><h3>Tropical Cocktails</h3><p>Island-inspired drinks that don't play around. Sip a mai tai while the Rockies surround you.</p></div>
+          <div class="card reveal"><div class="card-icon">🌺</div><h3>Aloha Vibes</h3><p>Warm staff, festive décor, and island time energy. The ultimate escape from ski-town hustle.</p></div>
+          <div class="card reveal"><div class="card-icon">🥢</div><h3>Hawaiian Classics</h3><p>Mochiko chicken, deviled eggs, edamame, and island entrees that taste like a flight to Honolulu.</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews-strip">
+      <div class="container">
+        <h2 class="section-title light">What People Are Saying</h2>
+        <div class="reviews-scroll">
+          <div class="review-card"><div class="stars">★★★★★</div><p>"Super fun place to get great food and a friendly greeting by staff. The highest tiki bar on earth invites you to enjoy yourself on island time!"</p><span>— Brian T., Local Guide</span></div>
+          <div class="review-card"><div class="stars">★★★★★</div><p>"Super warm place, and festive! Epic poke bowl, excellent flavor. And they do not play around with their drinks!"</p><span>— Joseph C., Local Guide</span></div>
+          <div class="review-card"><div class="stars">★★★★★</div><p>"The poke bowls are exceptional — pristine tuna and salmon that taste remarkably fresh. Vibrant, well-balanced, and crafted with care."</p><span>— Alfonso M., Local Guide</span></div>
+          <div class="review-card"><div class="stars">★★★★★</div><p>"We love the food, atmosphere and best service in town. Great vibe and tasty menu of Poke Bowls, Island entrees and appetizers."</p><span>— Happy Guest</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section id="menu" class="page">
+    <div class="page-hero tiki-hero">
+      <h1>Our Menu</h1>
+      <p>Island flavors at 9,600 feet — fresh, bold, and aloha-approved</p>
+    </div>
+    <div class="menu-body section-pad">
+      <div class="container">
+        <div class="menu-tabs">
+          <button class="tab-btn active" data-tab="starters">Starters</button>
+          <button class="tab-btn" data-tab="bowls">Poke Bowls</button>
+          <button class="tab-btn" data-tab="entrees">Island Entrees</button>
+          <button class="tab-btn" data-tab="drinks">Drinks</button>
+        </div>
+
+        <div class="tab-content active" id="tab-starters">
+          <div class="menu-grid">
+            <div class="menu-item"><div class="menu-item-info"><h4>Edamame</h4><p>Steamed & salted young soybeans, served warm</p></div><span class="price">$8</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Island Deviled Eggs</h4><p>House-made deviled eggs with a tropical twist</p></div><span class="price">$12</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Mochiko Chicken Bites</h4><p>Hawaiian-style crispy fried chicken bites with dipping sauce</p></div><span class="price">$14</span></div>
+            <div class="menu-item popular"><div class="menu-item-info"><h4>Tiki Nachos <span class="tag">🔥 Popular</span></h4><p>Wonton chips piled with island toppings & poke-style fish</p></div><span class="price">$16</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Crab Rangoon</h4><p>Crispy wontons filled with cream cheese & crab, sweet chili sauce</p></div><span class="price">$13</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Spam Musubi</h4><p>Classic Hawaiian street snack — grilled spam over seasoned rice, wrapped in nori</p></div><span class="price">$9</span></div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-bowls">
+          <p class="menu-intro">Build your bowl with your choice of base, protein, and toppings.</p>
+          <div class="menu-grid">
+            <div class="menu-item popular"><div class="menu-item-info"><h4>Ahi Tuna Bowl <span class="tag">⭐ Best Seller</span></h4><p>Pristine ahi tuna, rice, cucumber, avocado, sesame, seaweed salad, ponzu</p></div><span class="price">$22</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Salmon Bowl</h4><p>Fresh salmon, brown rice, mango salsa, jalapeño, edamame, sriracha aioli</p></div><span class="price">$22</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Steak Bowl</h4><p>Sliced steak, rice, toppings of your choice, house sauce</p></div><span class="price">$24</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Tofu Bowl (V)</h4><p>Marinated tofu, mixed greens, pickled veg, ginger dressing</p></div><span class="price">$18</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Shrimp Bowl</h4><p>Chilled shrimp, white rice, papaya, mint, coconut lime dressing</p></div><span class="price">$21</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Crab Bowl</h4><p>Real crab, sushi rice, avocado, sweet onion, tobiko, spicy mayo</p></div><span class="price">$26</span></div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-entrees">
+          <div class="menu-grid">
+            <div class="menu-item popular"><div class="menu-item-info"><h4>Mochiko Chicken Plate <span class="tag">🌺 Island Fav</span></h4><p>Full plate of Hawaiian fried chicken, mac salad, rice</p></div><span class="price">$22</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Kalua Pork Plate</h4><p>Slow-cooked pulled pork, cabbage, two scoops rice</p></div><span class="price">$21</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Loco Moco</h4><p>Beef patty over rice, fried egg, rich brown gravy — a Hawaiian diner classic</p></div><span class="price">$19</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Teriyaki Chicken</h4><p>Grilled chicken, house teriyaki glaze, rice, sesame, green onion</p></div><span class="price">$20</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Fish Tacos (2)</h4><p>Battered white fish, cabbage slaw, pineapple salsa, lime crema</p></div><span class="price">$18</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Coconut Shrimp</h4><p>Crispy coconut shrimp, mango dipping sauce, island slaw</p></div><span class="price">$23</span></div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-drinks">
+          <div class="menu-grid">
+            <div class="menu-item popular"><div class="menu-item-info"><h4>Mai Tai <span class="tag">🍹 Classic</span></h4><p>Rum, orgeat, orange liqueur, lime — the original tiki cocktail</p></div><span class="price">$14</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Lava Flow</h4><p>Rum, coconut cream, pineapple, strawberry swirl</p></div><span class="price">$14</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Painkiller</h4><p>Dark rum, coconut cream, OJ, pineapple, fresh nutmeg</p></div><span class="price">$15</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Blue Hawaiian</h4><p>Rum, Blue Curaçao, pineapple juice, coconut cream</p></div><span class="price">$13</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Mango Margarita</h4><p>Tequila, fresh mango, lime, Tajín rim</p></div><span class="price">$13</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Tiki Mocktail</h4><p>Pineapple, coconut, passionfruit, lime — zero proof</p></div><span class="price">$8</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Local Draft Beer</h4><p>Rotating Colorado craft drafts on tap</p></div><span class="price">$7</span></div>
+            <div class="menu-item"><div class="menu-item-info"><h4>Sake Selection</h4><p>Curated hot or cold sake pairings for your bowl</p></div><span class="price">$12+</span></div>
+          </div>
+        </div>
+        <p class="menu-note">Menu items may vary seasonally. Prices approximate. Please ask your server about allergens.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="page">
+    <div class="page-hero about-hero">
+      <h1>Our Story</h1>
+      <p>Island spirit, mountain altitude</p>
+    </div>
+    <div class="about-body section-pad">
+      <div class="container">
+        <div class="about-split">
+          <div class="about-text reveal">
+            <h2>A Little Piece of Aloha<br/><em>at 9,600 Feet</em></h2>
+            <p>Castaways Cove was born from a simple dream: bring the warm, welcoming spirit of Hawaiian island culture to the heart of the Colorado Rockies. Nestled in the mountain town of Breckenridge, we're an easygoing escape where poke bowls meet powder days and mai tais flow as freely as fresh mountain air.</p>
+            <p>We take pride in sourcing quality fish and fresh ingredients — because great poke starts with respect for the craft. Every bowl is vibrant and thoughtfully assembled. Every cocktail is made with intention. And every guest is welcomed like an old friend returning from a long journey at sea.</p>
+            <p>Whether you're a local who calls Breck home, or a visitor chasing snowy peaks, Castaways Cove is your island time-out — the highest tiki bar on earth, ready to transport you.</p>
+          </div>
+          <div class="about-visual reveal">
+            <div class="about-stat-card">
+              <div class="stat">9,600<span>ft</span></div>
+              <p>Highest tiki bar on Earth</p>
+            </div>
+            <div class="about-stat-card accent">
+              <div class="stat">4.7<span>⭐</span></div>
+              <p>473 happy reviews & counting</p>
+            </div>
+            <div class="about-stat-card">
+              <div class="stat">$20–30</div>
+              <p>Per person, full island experience</p>
+            </div>
+          </div>
+        </div>
+        <div class="values-row">
+          <div class="value-item reveal"><span class="value-icon">🤙</span><h3>Island Time</h3><p>We don't rush perfection. Great food and good vibes take the time they deserve.</p></div>
+          <div class="value-item reveal"><span class="value-icon">🫶</span><h3>All Are Welcome</h3><p>LGBTQ+ friendly and proud. The aloha spirit means everyone belongs here.</p></div>
+          <div class="value-item reveal"><span class="value-icon">🐟</span><h3>Quality First</h3><p>We source fish and ingredients we're proud of — freshness you can taste in every bite.</p></div>
+          <div class="value-item reveal"><span class="value-icon">🏔️</span><h3>Mountain Soul</h3><p>We're a Colorado story — tropical heart, mountain grit, year-round warmth.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="page">
+    <div class="page-hero gallery-hero">
+      <h1>Gallery</h1>
+      <p>Scenes from the cove — 429 photos and counting</p>
+    </div>
+    <div class="gallery-body section-pad">
+      <div class="container">
+        <div class="gallery-filter">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="food">Food</button>
+          <button class="filter-btn" data-filter="drinks">Drinks</button>
+          <button class="filter-btn" data-filter="vibes">Vibes</button>
+        </div>
+        <div class="gallery-grid" id="galleryGrid">
+          <div class="g-item food tall" data-category="food"><div class="g-img" style="background:linear-gradient(135deg,#ff6b35,#f7931e)"><span class="g-emoji">🍣</span></div><div class="g-overlay"><p>Ahi Tuna Bowl</p></div></div>
+          <div class="g-item drinks" data-category="drinks"><div class="g-img" style="background:linear-gradient(135deg,#00b4d8,#0077b6)"><span class="g-emoji">🍹</span></div><div class="g-overlay"><p>Blue Hawaiian</p></div></div>
+          <div class="g-item vibes wide" data-category="vibes"><div class="g-img" style="background:linear-gradient(135deg,#2d6a4f,#52b788)"><span class="g-emoji">🌴</span></div><div class="g-overlay"><p>Tiki Bar Interior</p></div></div>
+          <div class="g-item food" data-category="food"><div class="g-img" style="background:linear-gradient(135deg,#e9c46a,#f4a261)"><span class="g-emoji">🍗</span></div><div class="g-overlay"><p>Mochiko Chicken</p></div></div>
+          <div class="g-item drinks tall" data-category="drinks"><div class="g-img" style="background:linear-gradient(135deg,#e63946,#f4a261)"><span class="g-emoji">🌋</span></div><div class="g-overlay"><p>Lava Flow</p></div></div>
+          <div class="g-item vibes" data-category="vibes"><div class="g-img" style="background:linear-gradient(135deg,#6d4c41,#a1887f)"><span class="g-emoji">🏔️</span></div><div class="g-overlay"><p>Rocky Mountain Views</p></div></div>
+          <div class="g-item food wide" data-category="food"><div class="g-img" style="background:linear-gradient(135deg,#e76f51,#f4a261)"><span class="g-emoji">🐟</span></div><div class="g-overlay"><p>Salmon Bowl</p></div></div>
+          <div class="g-item vibes" data-category="vibes"><div class="g-img" style="background:linear-gradient(135deg,#457b9d,#1d3557)"><span class="g-emoji">🌺</span></div><div class="g-overlay"><p>Aloha Décor</p></div></div>
+          <div class="g-item drinks" data-category="drinks"><div class="g-img" style="background:linear-gradient(135deg,#ffd166,#ef8c4a)"><span class="g-emoji">🍸</span></div><div class="g-overlay"><p>Mai Tai</p></div></div>
+          <div class="g-item food" data-category="food"><div class="g-img" style="background:linear-gradient(135deg,#3a5a40,#a3b18a)"><span class="g-emoji">🥑</span></div><div class="g-overlay"><p>Fresh Toppings</p></div></div>
+          <div class="g-item vibes tall" data-category="vibes"><div class="g-img" style="background:linear-gradient(135deg,#f9c784,#fc7c5f)"><span class="g-emoji">🌅</span></div><div class="g-overlay"><p>Island Sunset Vibes</p></div></div>
+          <div class="g-item food" data-category="food"><div class="g-img" style="background:linear-gradient(135deg,#c77dff,#7b2d8b)"><span class="g-emoji">🥟</span></div><div class="g-overlay"><p>Crab Rangoon</p></div></div>
+        </div>
+        <p class="gallery-cta-text">See all 429 photos on <a href="https://castawaysbreck.com" target="_blank">our website</a> or Google Maps.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="page">
+    <div class="page-hero contact-hero">
+      <h1>Find Us</h1>
+      <p>Come hang with us on island time</p>
+    </div>
+    <div class="contact-body section-pad">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h2>Get in Touch</h2>
+            <div class="info-block"><div class="info-icon">📍</div><div><h4>Address</h4><p>100 South Park Avenue, Unit C 102<br/>Breckenridge, CO 80424</p></div></div>
+            <div class="info-block"><div class="info-icon">📞</div><div><h4>Phone</h4><p><a href="tel:+19704533929">+1 (970) 453-3929</a></p></div></div>
+            <div class="info-block"><div class="info-icon">🕐</div><div><h4>Hours</h4><p>Open Daily · 11:00 AM – Close<br/><em>Hours may vary seasonally</em></p></div></div>
+            <div class="info-block"><div class="info-icon">🌐</div><div><h4>Website & Menu</h4><p><a href="https://castawaysbreck.com" target="_blank">castawaysbreck.com</a><br/><a href="https://toasttab.com" target="_blank">Order on Toast</a></p></div></div>
+            <div class="service-tags">
+              <span>🍽️ Dine-In</span>
+              <span>🥡 Takeaway</span>
+              <span>🛵 Delivery</span>
+              <span>🌈 LGBTQ+ Friendly</span>
+            </div>
+          </div>
+          <div class="contact-form-wrap reveal">
+            <h2>Send a Message</h2>
+            <form class="contact-form" id="contactForm">
+              <div class="form-row">
+                <div class="form-group"><label for="fname">First Name</label><input type="text" id="fname" placeholder="Kai" required /></div>
+                <div class="form-group"><label for="lname">Last Name</label><input type="text" id="lname" placeholder="Aloha" required /></div>
+              </div>
+              <div class="form-group"><label for="email">Email</label><input type="email" id="email" placeholder="you@email.com" required /></div>
+              <div class="form-group"><label for="subject">Subject</label>
+                <select id="subject"><option value="">Select a topic</option><option>Reservation Inquiry</option><option>Private Event</option><option>Catering</option><option>General Question</option><option>Feedback</option></select>
+              </div>
+              <div class="form-group"><label for="message">Message</label><textarea id="message" rows="5" placeholder="Tell us what's on your mind..."></textarea></div>
+              <button type="submit" class="btn btn-primary full-width">Send Message 🌺</button>
+              <div class="form-success" id="formSuccess">🤙 Mahalo! We'll be in touch soon.</div>
+            </form>
+          </div>
+        </div>
+        <div class="map-placeholder reveal">
+          <span>📍</span>
+          <h3>100 S Park Ave, Unit C 102<br/>Breckenridge, CO 80424</h3>
+          <a href="https://www.google.com/maps/search/Castaways+Cove+Breckenridge" target="_blank" class="btn btn-primary">Open in Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">🌺 Castaways Cove</div>
+          <p>The highest tiki bar on Earth.<br/>Breckenridge, CO · Est. with Aloha.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#home" class="nav-link">Home</a></li>
+            <li><a href="#menu" class="nav-link">Menu</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Reach Us</h4>
+          <p>100 S Park Ave, Unit C 102<br/>Breckenridge, CO 80424</p>
+          <p><a href="tel:+19704533929">(970) 453-3929</a></p>
+          <p><a href="https://castawaysbreck.com" target="_blank">castawaysbreck.com</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Castaways Cove · All Rights Reserved · Made with 🌺 Aloha</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
